@@ -1,0 +1,92 @@
+nav img {
+  height: 71px;
+    width: 109px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: #000;
+  color: white;
+  padding-top: 20px;
+}
+.menu {
+  gap: 30px;
+  padding: 20px;
+  margin-top: 30px;
+  color: white;
+}
+.menu:hover {
+  color: #ff0000;
+}
+.main {
+  padding-left: 20px;
+  justify-content: space-around;
+  background-image: url(./assets/avatar.png);
+  background-repeat: no-repeat;
+}
+.main-left {
+  margin-top: 30px;
+  padding-right: 100px;
+}
+.btn {
+  background: #000;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.btn:hover {
+  background: #d38038;
+  cursor: pointer;
+}
+.exp1 img {
+  height: auto;
+  width: 40px;
+  gap: 20px;
+  padding-left: 20px;
+}
+.course {
+  margin-top: 20px;
+  font-size: 18px;
+  color: bold;
+}
+.head-part {
+  margin-top: 20px;
+  font-size: 20px;
+}
+footer {
+  background-color: #0e0e1a;
+}
+.footer {
+  display: flex;
+  padding: 23px 122px;
+  justify-content: space-between;
+}
+footer .footer-rights {
+  text-align: center;
+  color: gray;
+  padding: 12px 0;
+  font-size: 20px;
+}
+.footer-first {
+  color: white;
+  padding-right: 100px;
+}
+.footer-second {
+  color: white;
+  padding-top: 28px;
+  display: flex;
+  gap: 40px;
+}
+.footer-second a {
+  color: white;
+  text-decoration: none;
+}
+.footer-second a:hover {
+  color: #d38038;
+  cursor: pointer;
+}
+.info{
+    color: gray;
+}
